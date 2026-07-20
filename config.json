@@ -1,0 +1,25 @@
+{
+  "voice": {
+    "gender": "female",
+    "rate": 180,
+    "volume": 1.0
+  },
+  "speech_recognition": {
+    "pause_threshold": 0.8,
+    "language": "en-in"
+  },
+  "sites": {
+    "youtube": "https://youtube.com",
+    "google": "https://google.com",
+    "wikipedia": "https://wikipedia.com",
+    "instagram": "https://instagram.com",
+    "geeksforgeeks": "https://www.geeksforgeeks.org",
+    "erp login": "https://ternaqualcampus.com",
+    "qualcampus": "https://ternaqualcampus.com",
+    "whatsapp": "https://web.whatsapp.com",
+    "github": "https://github.com"
+  },
+  "paths": {
+    "music": "C:\\python\\miniproject\\O-Rangrez.mp3"
+  }
+}
